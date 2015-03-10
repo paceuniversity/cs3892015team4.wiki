@@ -23,6 +23,10 @@ An educational math game for children 5 years old and under that displays shapes
 
 [Issues](https://github.com/paceuniversity/cs3892015team4/issues)
 
+[Team 3's Evaluation of Our Backlog]
+(https://docs.google.com/a/pace.edu/document/d/1E0fvlHnIO-GwFV8_fv3strSndDYJ4Cvf06bn_oBQZCE/edit)
+
+
 ## Architecture & Design
 
 
