@@ -14,6 +14,7 @@ An educational math game for children 5 years old and under that displays shapes
 
 ## Product Backlog
 [User Stories](https://docs.google.com/spreadsheets/d/18byBIGsL0h7zoL-PUWlJ49Q3kF0mLIkDU992BQIAUfA/edit?usp=sharing)
+[Issues](https://github.com/paceuniversity/cs3892015team4/issues)
 
 ## Architecture & Design
 
