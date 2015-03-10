@@ -5,9 +5,6 @@ Alex Ortiz - ao16030n@pace.edu
 Tiarah Simon - ts33337p@pace.edu
 Hanna Shaikh - hs10164p@pace.edu
 
-
-<img src="https://www.dropbox.com/s/6ilbe4lbj47va54/Team4.JPG?dl=0" border="0" alt=" Group Picture">
-
 ![alt text][logo]
 [logo]: https://cloud.githubusercontent.com/assets/10870268/6583798/fcc179e2-c73c-11e4-8134-78355b16ebbe.JPG
 
