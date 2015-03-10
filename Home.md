@@ -46,3 +46,6 @@ An educational math game for children 5 years old and under that displays shapes
 [Calendar](https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York)
 
 ## Tools
+* Google Docs
+* GitHub
+* Adobe PhotoShop
