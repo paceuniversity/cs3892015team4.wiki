@@ -40,6 +40,7 @@ An educational math game for children 5 years old and under that displays shapes
 ## Process Description
 
 ## Communications
+See our <a href="">progress</a>.
 
 ## Calendar
 
