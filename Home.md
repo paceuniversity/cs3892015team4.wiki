@@ -1,9 +1,9 @@
 # App Name: Math League
 
 ## Team
-Alex Ortiz - ao16030n@pace.edu
-Tiarah Simon - ts33337p@pace.edu
-Hanna Shaikh - hs10164p@pace.edu
+* Alex Ortiz - ao16030n@pace.edu
+* Tiarah Simon - ts33337p@pace.edu
+* Hanna Shaikh - hs10164p@pace.edu
 
 ![alt text][logo]
 [logo]: https://cloud.githubusercontent.com/assets/10870268/6583798/fcc179e2-c73c-11e4-8134-78355b16ebbe.JPG
