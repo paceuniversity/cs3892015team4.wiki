@@ -51,6 +51,7 @@ See our <a href="https://github.com/paceuniversity/cs3892015team4/wiki/Communica
 [Calendar](https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York)
 
 ## Tools
+* Android Studio
 * Google Docs
 * GitHub
 * Adobe PhotoShop
