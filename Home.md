@@ -1,11 +1,11 @@
 # App Name: Math League
 
 ## Team
-Name               | Email
- ----------------- | -----------------
-Alex Ortiz         | ao16030n@pace.edu
-Hanna Shaikh       | hs10164p@pace.edu
-Tiarah Simon       | ts33337p@pace.edu
+Name               | Email             | Roles
+ ----------------- | ----------------- | -----------------
+Alex Ortiz         | ao16030n@pace.edu | Product Developer
+Hanna Shaikh       | hs10164p@pace.edu | Scrum Master
+Tiarah Simon       | ts33337p@pace.edu | Project Manager
 
 ![alt text][logo]
 [logo]: https://cloud.githubusercontent.com/assets/10870268/6583798/fcc179e2-c73c-11e4-8134-78355b16ebbe.JPG
