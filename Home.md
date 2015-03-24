@@ -34,7 +34,7 @@ An educational math game for children 5 years old and under that displays shapes
 
 
 ## Scrums
-
+   [Sprint 1](https://docs.google.com/document/d/1uL2EUlP9mcQpNE4Z7g1aSVFcsv15ZuYp0IL92cxziuU/edit?usp=sharing)
 
 ## Demo & Retrospectives
 
