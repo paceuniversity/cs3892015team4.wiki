@@ -38,6 +38,7 @@ An educational math game for children 5 years old and under that displays shapes
 
 ## Scrums
 [Scrum Meeting 1 - Alex](https://paceuniversity-my.sharepoint.com/personal/ao16030n_pace_edu/_layouts/15/WopiFrame.aspx?sourcedoc=%7BD1FB5E90-DC25-4B2E-BBEC-6C4FF36C2397%7D&file=Scrum%20Meeting%201.docx&action=default)
+
 [Scrum Meeting 1 - Hanna](https://drive.google.com/file/d/0B-ckEJJV0FBtRnl2Q2hxN0F1Ujg/view?usp=sharing)
 
 ## Demo & Retrospectives
