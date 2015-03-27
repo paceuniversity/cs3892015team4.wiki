@@ -29,7 +29,7 @@ An educational math game for children 5 years old and under that displays shapes
 
 ## Architecture & Design
 
-![alt text][logo]
+![alt text][open1]
 ![open1](https://cloud.githubusercontent.com/assets/10870268/6861311/9d2eae5c-d40a-11e4-8c28-939ce5b3209e.png)
 
 
