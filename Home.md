@@ -41,6 +41,8 @@ An educational math game for children 5 years old and under that displays shapes
 
 [Scrum Meeting 1 - Hanna](https://drive.google.com/file/d/0B-ckEJJV0FBtRnl2Q2hxN0F1Ujg/view?usp=sharing)
 
+[Scrum Meeting 1 - Tiarah](https://docs.google.com/document/d/16lrlXsWRqyFA6FwX75sYZ5Fet-72woWiZ0nC8EAlG2o/edit?usp=sharing)
+
 ## Demo & Retrospectives
 
 
