@@ -43,6 +43,8 @@ An educational math game for children 5 years old and under that displays shapes
 
 [Scrum Meeting 1 - Tiarah](https://docs.google.com/document/d/16lrlXsWRqyFA6FwX75sYZ5Fet-72woWiZ0nC8EAlG2o/edit?usp=sharing)
 
+[Scrum Meeting 2](https://docs.google.com/document/d/1UAKDFrLT_NYVjbsSGaqq4_edoQB6ZAiWFWp06-6c4_g/edit)
+
 ## Demo & Retrospectives
 
 
