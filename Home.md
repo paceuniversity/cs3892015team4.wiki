@@ -66,4 +66,5 @@ See our <a href="https://github.com/paceuniversity/cs3892015team4/wiki/Communica
 * Adobe PhotoShop
 
 ##Sprint 1
-[Spring 1 Planning](https://docs.google.com/document/d/1uL2EUlP9mcQpNE4Z7g1aSVFcsv15ZuYp0IL92cxziuU/edit?usp=sharing)
+[Sprint 1 Planning](https://docs.google.com/document/d/1uL2EUlP9mcQpNE4Z7g1aSVFcsv15ZuYp0IL92cxziuU/edit?usp=sharing)
+[Sprint 2 Planning](https://docs.google.com/document/d/1S2OYbxDz4El2U06LXaLuxdC9rgAuo4vD6wDYgz3lazI/edit?usp=sharing)
