@@ -46,7 +46,7 @@ An educational math game for children 5 years old and under that displays shapes
 [Scrum Meeting 2](https://docs.google.com/document/d/1UAKDFrLT_NYVjbsSGaqq4_edoQB6ZAiWFWp06-6c4_g/edit)
 
 ## Demo & Retrospectives
-[Spring 1 Demo and Retrospective](https://docs.google.com/document/d/1K93eyRBDI5AoPG4RJYWPrwSWAUVtfAQ0aLXaoIq0aUQ/edit?usp=sharing)
+[Sprint 1 Demo and Retrospective](https://docs.google.com/document/d/1K93eyRBDI5AoPG4RJYWPrwSWAUVtfAQ0aLXaoIq0aUQ/edit?usp=sharing)
 
 ## Testing
 
