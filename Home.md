@@ -51,7 +51,12 @@ An educational math game for children 5 years old and under that displays shapes
 ### Sprint 2
 
 ## Demo & Retrospectives
+
+### Sprint 1
+
 [Sprint 1 Demo and Retrospective](https://docs.google.com/document/d/1K93eyRBDI5AoPG4RJYWPrwSWAUVtfAQ0aLXaoIq0aUQ/edit?usp=sharing)
+
+### Sprint 2
 
 ## Testing
 
