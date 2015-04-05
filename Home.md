@@ -19,24 +19,27 @@ An educational math game for children 5 years old and under that displays shapes
 ## Product Backlog
 [User Stories](https://docs.google.com/spreadsheets/d/18byBIGsL0h7zoL-PUWlJ49Q3kF0mLIkDU992BQIAUfA/edit?usp=sharing)  
 
-
-
 [Issues](https://github.com/paceuniversity/cs3892015team4/issues)
 
 [Team 3's Evaluation of Our Backlog]
 (https://docs.google.com/a/pace.edu/document/d/1E0fvlHnIO-GwFV8_fv3strSndDYJ4Cvf06bn_oBQZCE/edit)
 
-
 ## Architecture & Design
-
 
 ![open1](https://cloud.githubusercontent.com/assets/10870268/6861311/9d2eae5c-d40a-11e4-8c28-939ce5b3209e.png)
 
-
 ## Content
 
+## Sprints' Planning
+
+[Sprint 1 Planning](https://docs.google.com/document/d/1uL2EUlP9mcQpNE4Z7g1aSVFcsv15ZuYp0IL92cxziuU/edit?usp=sharing)
+
+[Sprint 2 Planning](https://docs.google.com/document/d/1S2OYbxDz4El2U06LXaLuxdC9rgAuo4vD6wDYgz3lazI/edit?usp=sharing)
 
 ## Scrums
+
+### Sprint 1
+
 [Scrum Meeting 1 - Alex](https://paceuniversity-my.sharepoint.com/personal/ao16030n_pace_edu/_layouts/15/WopiFrame.aspx?sourcedoc=%7BD1FB5E90-DC25-4B2E-BBEC-6C4FF36C2397%7D&file=Scrum%20Meeting%201.docx&action=default)
 
 [Scrum Meeting 1 - Hanna](https://drive.google.com/file/d/0B-ckEJJV0FBtRnl2Q2hxN0F1Ujg/view?usp=sharing)
@@ -44,6 +47,8 @@ An educational math game for children 5 years old and under that displays shapes
 [Scrum Meeting 1 - Tiarah](https://docs.google.com/document/d/16lrlXsWRqyFA6FwX75sYZ5Fet-72woWiZ0nC8EAlG2o/edit?usp=sharing)
 
 [Scrum Meeting 2](https://docs.google.com/document/d/1UAKDFrLT_NYVjbsSGaqq4_edoQB6ZAiWFWp06-6c4_g/edit)
+
+### Sprint 2
 
 ## Demo & Retrospectives
 [Sprint 1 Demo and Retrospective](https://docs.google.com/document/d/1K93eyRBDI5AoPG4RJYWPrwSWAUVtfAQ0aLXaoIq0aUQ/edit?usp=sharing)
@@ -65,6 +70,4 @@ See our <a href="https://github.com/paceuniversity/cs3892015team4/wiki/Communica
 * GitHub
 * Adobe PhotoShop
 
-##Sprint 1
-[Sprint 1 Planning](https://docs.google.com/document/d/1uL2EUlP9mcQpNE4Z7g1aSVFcsv15ZuYp0IL92cxziuU/edit?usp=sharing)
-[Sprint 2 Planning](https://docs.google.com/document/d/1S2OYbxDz4El2U06LXaLuxdC9rgAuo4vD6wDYgz3lazI/edit?usp=sharing)
+
