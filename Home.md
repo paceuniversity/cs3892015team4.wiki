@@ -52,7 +52,7 @@ An educational math game for children 5 years old and under that displays shapes
 
 ### Sprint 2
 
-[Scrum Meeting](https://docs.google.com/document/d/1ETtsG0UJ2EW9uC3Zw_0uhnQSBb_4RLNnVbx57t7a8NI/edit?usp=sharing)
+[Scrum Meeting 1](https://docs.google.com/document/d/1ETtsG0UJ2EW9uC3Zw_0uhnQSBb_4RLNnVbx57t7a8NI/edit?usp=sharing)
 
 ## Demo & Retrospectives
 [Sprint 1](https://github.com/paceuniversity/cs3892015team4/wiki/Sprint-1-Demo-and-Retrospective)
