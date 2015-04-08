@@ -8,7 +8,7 @@ Hanna Shaikh       | hs10164p@pace.edu | Scrum Master
 Tiarah Simon       | ts33337p@pace.edu | Product Owner
 
 ![alt text][logo]
-[logo]: (https://cloud.githubusercontent.com/assets/10870268/6583798/fcc179e2-c73c-11e4-8134-78355b16ebbe.JPG =100x20)
+[logo]: https://cloud.githubusercontent.com/assets/10870268/6583798/fcc179e2-c73c-11e4-8134-78355b16ebbe.JPG
 
 ## Description
 An educational math game for children 5 years old and under that displays shapes and characters to help them visually learn how to add and subtract. Our app will use different types of interactive math games where each game has “Math Superhero” theme.
