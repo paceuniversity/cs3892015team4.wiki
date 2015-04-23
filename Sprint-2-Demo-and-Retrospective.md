@@ -35,4 +35,6 @@ We planned to complete 5 User Stories and were able to complete 4 of them.
 **Status of the evolution of the Product Backlog**
 * Through Sprint 2...
 
-**<a href "https://docs.google.com/spreadsheets/d/1hTGouMMbbyCC_XrTmyKT4hvGT8Ox58V1v2Z23HCRywg/edit#gid=0>Burndown Chart</a>**
+**<a href="https://docs.google.com/spreadsheets/d/1hTGouMMbbyCC_XrTmyKT4hvGT8Ox58V1v2Z23HCRywg/edit#gid=0>Burndown Chart</a>**
+
+**<a href="https://github.com/Hanna7/cs3892015team4/graphs/contributors">Statistics for GitHub</a>**
