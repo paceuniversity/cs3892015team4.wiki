@@ -38,4 +38,5 @@ We planned to complete 5 User Stories and were able to complete 4 of them.
 **Burndown Chart** 
 
 <a href="https://docs.google.com/spreadsheets/d/1hTGouMMbbyCC_XrTmyKT4hvGT8Ox58V1v2Z23HCRywg/edit#gid=0><Click here</a> 
+
 Statistics for GitHub
