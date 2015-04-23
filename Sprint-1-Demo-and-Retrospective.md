@@ -19,6 +19,11 @@ We planned to complete 5 User Stories and we were able to complete 2 of them.
 **Planned versus actual velocity**
 
 **Sprint retrospective written summary**
-* 
+* _What should the team start doing?_        
+We should start putting more time in learning Android and Github in order to make sure we are working efficiently.
+* _What should the team continue doing? (in terms of process, communications …)_     
+We should try to come together one day and work on the project together at the same time.
+* _Status of the evolution of the Product Backlog_     
+Through Sprint 1, we noticed that some of our User Stories required more detail and with that more things to code. Also, we noticed that we did not take into account a Splash Screen in our app in which the app icon will be displayed for a couple of seconds before the main menu is supposed to appear. We added that to our Product Backlog and other that that, our backlog remained the same.
 
 [Sprint 1 Demo and Retrospective](https://docs.google.com/document/d/1K93eyRBDI5AoPG4RJYWPrwSWAUVtfAQ0aLXaoIq0aUQ/edit?usp=sharing)
