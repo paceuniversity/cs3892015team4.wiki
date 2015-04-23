@@ -30,4 +30,3 @@ Through Sprint 1, we noticed that some of our User Stories required more detail 
 
 **[Statistics for GitHub]()**
 
-[Sprint 1 Demo and Retrospective](https://docs.google.com/document/d/1K93eyRBDI5AoPG4RJYWPrwSWAUVtfAQ0aLXaoIq0aUQ/edit?usp=sharing)
