@@ -33,7 +33,10 @@ We planned to complete 5 User Stories and were able to complete 4 of them.
    We should still come together more. We were able to code together for a couple of hours which really helped as it allowed us all to get on the same page. 
 
 **Status of the evolution of the Product Backlog**
-* Through Sprint 2...
+* Through Sprint 2... "As of the end of Sprint 2, we managed to complete some of the graphics we will be using within the app as well as the app icon. We also were able to add music to the app to make the experience a lot more entertaining for 
+our target audience. Another thing we were able to do was to make the app stay in the portrait orientation as we 
+feel that that would be the best way that the app would play out. Finally, we were able to create a seekbar in 
+the options menu of our app that controls the volume of the music in the app."
 
 **Burndown Chart** 
 
