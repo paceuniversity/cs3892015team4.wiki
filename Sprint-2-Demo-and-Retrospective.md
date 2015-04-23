@@ -33,9 +33,10 @@ We planned to complete 5 User Stories and were able to complete 4 of them.
    We should still come together more. We were able to code together for a couple of hours which really helped as it allowed us all to get on the same page. 
 
 **Status of the evolution of the Product Backlog**
-* Through Sprint 2...
+* Through Sprint 2..
 
-**<a href="https://docs.google.com/spreadsheets/d/1hTGouMMbbyCC_XrTmyKT4hvGT8Ox58V1v2Z23HCRywg/edit#gid=0>Burndown Chart</a>**
+**Burndown Chart**
+<a href="">Click here</a>
 
-
-**<a href="https://github.com/Hanna7/cs3892015team4/graphs/contributors">Statistics for GitHub</a>**
+**Statistics of GitHub?**
+<a href="">Click here</a>
