@@ -18,3 +18,4 @@ The goal of this sprint was to complete a lot of the background functions of our
 **Number of stories planned versus implemented**
 
 We planned to complete 5 User Stories and were able to complete 4 of them.
+
