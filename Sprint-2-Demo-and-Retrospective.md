@@ -6,7 +6,7 @@ our target audience. Another thing we were able to do was to make the app stay i
 feel that that would be the best way that the app would play out. Finally, we were able to create a seekbar in 
 the options menu of our app that controls the volume of the music in the app.
 * <a href="https://github.com/paceuniversity/cs3892015team4/wiki/Sprint-2-Screenshots">Screenshots</a>
-* <a href="">Video Demo</a>
+* [Video Demo](https://drive.google.com/file/d/0B01i1MhibaxmcEQ4ZWNCaTctN3M/view?usp=sharing)
 * [APKs](https://drive.google.com/folderview?id=0B01i1MhibaxmfmNZelB2Tm8wd3pGSl9rZkt1U08wVU1FdlpZUzRCa2tIVFBnbnA5a3p4MTA&usp=sharing)
 
 
