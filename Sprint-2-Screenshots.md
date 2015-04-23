@@ -1,0 +1,6 @@
+**App Icon**
+
+![App Icon on Homescreen](https://cloud.githubusercontent.com/assets/10860039/7302506/ddfd4da4-e9b7-11e4-9f81-524fc43152db.png)
+![Splash Screen](https://cloud.githubusercontent.com/assets/10860039/7302507/dffd0e82-e9b7-11e4-8ff7-3bbf6ba559ed.png)
+![Main Menu with New Icon](https://cloud.githubusercontent.com/assets/10860039/7302509/e1c6ac6e-e9b7-11e4-8b63-2fee965b4fa5.png)
+![Volume Control](https://cloud.githubusercontent.com/assets/10860039/7302510/e39358bc-e9b7-11e4-8581-82afd03d212b.png)
