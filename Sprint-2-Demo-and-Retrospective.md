@@ -1,1 +1,0 @@
-[Sprint 2 Demo and Retrospective](https://docs.google.com/document/d/1Vbq4FYiGfNzneuIaQt1gxeUbQSohp6_NwJHHM_aaDP4/edit?usp=sharing)
