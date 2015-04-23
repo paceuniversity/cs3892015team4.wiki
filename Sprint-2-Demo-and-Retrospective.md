@@ -41,4 +41,4 @@ We planned to complete 5 User Stories and were able to complete 4 of them.
 
 **Statistics of GitHub**
 
-<a href="">Click here</a>
+<a href="https://github.com/Hanna7/cs3892015team4/graphs/contributors">Click here</a>
