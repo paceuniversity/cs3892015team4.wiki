@@ -29,4 +29,14 @@ We planned to complete 5 User Stories and were able to complete 4 of them.
 * What should the team stop doing?
    We should stop putting the games as the last thing to do for our app because it is essential that our app has games that work perfectly.
 
+* What should the team continue doing? (in terms of process, communications …)
+   We should still come together more. We were able to code together for a couple of hours which really helped as it allowed us all to get on the same page. 
 
+**Status of the evolution of the Product Backlog**
+* Through Sprint 2...
+
+**Burndown Chart**
+Click here
+
+**Statistics for GitHub**
+Click here
