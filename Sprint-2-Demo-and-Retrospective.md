@@ -24,9 +24,7 @@ We planned to complete 5 User Stories and were able to complete 4 of them.
 **Sprint retrospective written summary**
 * What should the team start doing?
 
-   We should start putting more time in learning Github as we did start having some issues when it came to uploading      
-   and merging code. We did get a little more comfortable with Android Studio during this sprint, however there is   
-   always room for more to learn and so we shouldn’t stop learning about Android either.
+   We should start putting more time in learning Github as we did start having some issues when it came to uploading and merging code. We did get a little more comfortable with Android Studio during this sprint, however there is   always room for more to learn and so we shouldn’t stop learning about Android either.
 
 
 
