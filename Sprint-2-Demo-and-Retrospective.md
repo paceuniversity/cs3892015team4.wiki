@@ -7,7 +7,8 @@ feel that that would be the best way that the app would play out. Finally, we we
 the options menu of our app that controls the volume of the music in the app.
 * <a href="https://github.com/paceuniversity/cs3892015team4/wiki/Sprint-2-Screenshots">Screenshots</a>
 * <a href="">Video demo</a>
-* <a href=""">"https://drive.google.com/folderview?id=0B01i1MhibaxmfmNZelB2Tm8wd3pGSl9rZkt1U08wVU1FdlpZUzRCa2tIVFBnbnA5a3p4MTA&usp=sharing">APKs</a>
+*[APKs](https://drive.google.com/folderview?id=0B01i1MhibaxmfmNZelB2Tm8wd3pGSl9rZkt1U08wVU1FdlpZUzRCa2tIVFBnbnA5a3p4MTA&usp=sharing)
+
 
 ##Retrospective
 
