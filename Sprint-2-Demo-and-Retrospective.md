@@ -41,4 +41,4 @@ Click here
 
 **Statistics for GitHub**
 
-Click here
+<a href="https://github.com/Hanna7/cs3892015team4/graphs/contributors">Click here</a>
