@@ -1,5 +1,4 @@
 **App Icon on Homescreen**
-
 ![App Icon on Homescreen](https://cloud.githubusercontent.com/assets/10860039/7302506/ddfd4da4-e9b7-11e4-9f81-524fc43152db.png)
 
 **Splash Screen**
