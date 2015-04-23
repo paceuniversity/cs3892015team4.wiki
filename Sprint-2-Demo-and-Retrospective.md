@@ -36,7 +36,9 @@ We planned to complete 5 User Stories and were able to complete 4 of them.
 * Through Sprint 2..
 
 **Burndown Chart**
+
 <a href="">Click here</a>
 
-**Statistics of GitHub?**
+**Statistics of GitHub**
+
 <a href="">Click here</a>
