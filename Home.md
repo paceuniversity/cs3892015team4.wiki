@@ -60,6 +60,9 @@ An educational math game for children 5 years old and under that displays shapes
 
 [Scrum Meeting 3](https://docs.google.com/document/d/1MOJGSS_Ndcn5NCJ4KSWH3m4q1L3XpQpha_Xa3aaAXRg/edit?usp=sharing)
 
+### Sprint 3
+[Scrum Meeting 1](https://docs.google.com/document/d/1iWeIGKr1Xa8AKI7Sw0mDOTdJQOXez259ysi2RkqDpJw/edit?usp=sharing)
+
 ## Demo & Retrospectives
 [Sprint 1](https://github.com/paceuniversity/cs3892015team4/wiki/Sprint-1-Demo-and-Retrospective)
 
