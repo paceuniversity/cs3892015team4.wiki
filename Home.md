@@ -47,15 +47,10 @@ An educational math game for children 5 years old and under that displays shapes
 
 ## Scrums
 
-### Sprint 1
+### Sprint 3
+[Scrum Meeting 2](https://docs.google.com/document/d/1ynHJY-uaBcWyYK3czFerntww1aNYV0PruBEu3qqQewA/edit?usp=sharing)
 
-[Scrum Meeting 2](https://docs.google.com/document/d/1UAKDFrLT_NYVjbsSGaqq4_edoQB6ZAiWFWp06-6c4_g/edit)
-
-[Scrum Meeting 1 - Alex](https://paceuniversity-my.sharepoint.com/personal/ao16030n_pace_edu/_layouts/15/WopiFrame.aspx?sourcedoc=%7BD1FB5E90-DC25-4B2E-BBEC-6C4FF36C2397%7D&file=Scrum%20Meeting%201.docx&action=default)
-
-[Scrum Meeting 1 - Hanna](https://drive.google.com/file/d/0B-ckEJJV0FBtRnl2Q2hxN0F1Ujg/view?usp=sharing)
-
-[Scrum Meeting 1 - Tiarah](https://docs.google.com/document/d/16lrlXsWRqyFA6FwX75sYZ5Fet-72woWiZ0nC8EAlG2o/edit?usp=sharing)
+[Scrum Meeting 1](https://docs.google.com/document/d/1iWeIGKr1Xa8AKI7Sw0mDOTdJQOXez259ysi2RkqDpJw/edit?usp=sharing)
 
 ### Sprint 2
 
@@ -65,10 +60,15 @@ An educational math game for children 5 years old and under that displays shapes
 
 [Scrum Meeting 1](https://docs.google.com/document/d/1ETtsG0UJ2EW9uC3Zw_0uhnQSBb_4RLNnVbx57t7a8NI/edit?usp=sharing)
 
-### Sprint 3
-[Scrum Meeting 2](https://docs.google.com/document/d/1ynHJY-uaBcWyYK3czFerntww1aNYV0PruBEu3qqQewA/edit?usp=sharing)
+### Sprint 1
 
-[Scrum Meeting 1](https://docs.google.com/document/d/1iWeIGKr1Xa8AKI7Sw0mDOTdJQOXez259ysi2RkqDpJw/edit?usp=sharing)
+[Scrum Meeting 2](https://docs.google.com/document/d/1UAKDFrLT_NYVjbsSGaqq4_edoQB6ZAiWFWp06-6c4_g/edit)
+
+[Scrum Meeting 1 - Alex](https://paceuniversity-my.sharepoint.com/personal/ao16030n_pace_edu/_layouts/15/WopiFrame.aspx?sourcedoc=%7BD1FB5E90-DC25-4B2E-BBEC-6C4FF36C2397%7D&file=Scrum%20Meeting%201.docx&action=default)
+
+[Scrum Meeting 1 - Hanna](https://drive.google.com/file/d/0B-ckEJJV0FBtRnl2Q2hxN0F1Ujg/view?usp=sharing)
+
+[Scrum Meeting 1 - Tiarah](https://docs.google.com/document/d/16lrlXsWRqyFA6FwX75sYZ5Fet-72woWiZ0nC8EAlG2o/edit?usp=sharing)
 
 ## Demo & Retrospectives
 
