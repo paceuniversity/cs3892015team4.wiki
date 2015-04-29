@@ -39,11 +39,11 @@ An educational math game for children 5 years old and under that displays shapes
 
 ## Sprints' Planning
 
-[Sprint 1 Planning](https://docs.google.com/document/d/1uL2EUlP9mcQpNE4Z7g1aSVFcsv15ZuYp0IL92cxziuU/edit?usp=sharing)
+[Sprint 3 Planning](https://docs.google.com/document/d/1vUPLeD72lYgjGm80_azauAHb8TNlKkohPjXrKHzm5LA/edit?usp=sharing)
 
 [Sprint 2 Planning](https://docs.google.com/document/d/1S2OYbxDz4El2U06LXaLuxdC9rgAuo4vD6wDYgz3lazI/edit?usp=sharing)
 
-[Sprint 3 Planning](https://docs.google.com/document/d/1vUPLeD72lYgjGm80_azauAHb8TNlKkohPjXrKHzm5LA/edit?usp=sharing)
+[Sprint 1 Planning](https://docs.google.com/document/d/1uL2EUlP9mcQpNE4Z7g1aSVFcsv15ZuYp0IL92cxziuU/edit?usp=sharing)
 
 ## Scrums
 
