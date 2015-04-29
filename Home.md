@@ -70,9 +70,9 @@ An educational math game for children 5 years old and under that displays shapes
 
 ## Demo & Retrospectives
 
-[Sprint 2](https://github.com/paceuniversity/cs3892015team4/wiki/Sprint-2-Demo-and-Retrospective)
+[Demo and Retrospective 2](https://github.com/paceuniversity/cs3892015team4/wiki/Sprint-2-Demo-and-Retrospective)
 
-[Sprint 1](https://github.com/paceuniversity/cs3892015team4/wiki/Sprint-1-Demo-and-Retrospective)
+[Demo and Retrospective 2](https://github.com/paceuniversity/cs3892015team4/wiki/Sprint-1-Demo-and-Retrospective)
 
 ##Code
 [Code](https://github.com/paceuniversity/cs3892015team4)
