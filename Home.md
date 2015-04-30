@@ -48,6 +48,8 @@ An educational math game for children 5 years old and under that displays shapes
 ## Scrums
 
 ### Sprint 3
+[Scrum Meeting 3](https://docs.google.com/document/d/1V3N2PZTeQbABrK8lK0XgJfCm2vV8tuUivTxllfrTpCI/edit?usp=sharing)
+
 [Scrum Meeting 2](https://docs.google.com/document/d/1ynHJY-uaBcWyYK3czFerntww1aNYV0PruBEu3qqQewA/edit?usp=sharing)
 
 [Scrum Meeting 1](https://docs.google.com/document/d/1iWeIGKr1Xa8AKI7Sw0mDOTdJQOXez259ysi2RkqDpJw/edit?usp=sharing)
