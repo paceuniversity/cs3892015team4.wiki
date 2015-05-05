@@ -37,8 +37,6 @@ An educational math game for children 5 years old and under that displays shapes
 
 [Sprint 1 Screenshots](https://github.com/paceuniversity/cs3892015team4/wiki/Sprint-1-Screenshots)
 
-[Sprint 3 APKs](https://drive.google.com/folderview?id=0B01i1MhibaxmfnpvbFU3N0tGUnZCR3BKVDlHWnEyN3AtcjEta0RBekd2anhISTM1ekY3Yms&usp=sharing)
-
 ## Sprints' Planning
 
 [Sprint 3 Planning](https://docs.google.com/document/d/1vUPLeD72lYgjGm80_azauAHb8TNlKkohPjXrKHzm5LA/edit?usp=sharing)
@@ -75,6 +73,8 @@ An educational math game for children 5 years old and under that displays shapes
 [Scrum Meeting 1 - Tiarah](https://docs.google.com/document/d/16lrlXsWRqyFA6FwX75sYZ5Fet-72woWiZ0nC8EAlG2o/edit?usp=sharing)
 
 ## Demo & Retrospectives
+
+[Sprint 3 APKs](https://drive.google.com/folderview?id=0B01i1MhibaxmfnpvbFU3N0tGUnZCR3BKVDlHWnEyN3AtcjEta0RBekd2anhISTM1ekY3Yms&usp=sharing)
 
 [Demo and Retrospective 2](https://github.com/paceuniversity/cs3892015team4/wiki/Sprint-2-Demo-and-Retrospective)
 
